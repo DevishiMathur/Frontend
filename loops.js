@@ -1,17 +1,25 @@
-const cars=["Ford","BMW","Mercedes","Mahindra","Maruti"];
-let len=cars.length;
-let text=" ";
-let i=0;
-// for loop
-for(i=0 ; i<len;i++){
-    text += cars[i]+" ";
+//loops are normal like the c/c++ loops 
+var i; // not const cause we cant change const's value after decleration;
+for(i=1 ; i<11 ; i++){
+  console.log('2 x '+i+' = '+i*2);
 }
-console.log("Using for loop: " + text);
 
-//while loop
-while(cars[i]){
-    text+= cars[i]+ " ";
-    i++;
+//loops in array 
+var arr =['A','B','C'];
+for(var i=0 ; i<3 ; i++){
+  console.log("Element "+arr[i]+ " at index :", i);
 }
-console.log("Using while loop: "+ text);
 
+var i=5;
+while(i>0){
+  console.log(i);
+  i--;
+}
+console.log("only printing even numbers in desc order");
+var i=10;
+while(i>=0){
+  if(i%2==0){
+    console.log(i);
+  }
+  i--;
+}
