@@ -27,6 +27,11 @@ button{
   border-radius: 10px;
   border: none;
   cursor: pointer;
+  padding: 10px;
+}
+
+.topButton{
+  background-color: rgb(210, 175, 133);
 }
 
 button:hover{
